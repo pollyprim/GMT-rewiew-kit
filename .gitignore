@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.decklibs/
+.translib/
+gmt-demo/upstream/
+*.zip
+gmt-demo/humanoid-general-motion-tracking-*/

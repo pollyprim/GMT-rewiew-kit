@@ -40,3 +40,38 @@ reference задаёт синтетический подъём и возврат
 
 [Chen et al., GMT](https://arxiv.org/abs/2506.14770v2), § 3.4 и таблица 2b. Авторы обучают политику, а мы исследуем доступность будущих точек при фиксированном MPC. Эти эксперименты не эквивалентны. MPKPE по звеньям и RMSE одной точки напрямую несопоставимы.
 
+## Humanoid Motion Tracking
+
+Исследование влияния информации о будущей траектории
+на точность управления движением робота.
+
+### Содержание
+
+- Демонстрация предобученной политики GMT на Unitree G1.
+- Воспроизведение эталонных движений в MuJoCo.
+- Эксперимент с Model Predictive Control (MPC).
+- Исследование фазового запаздывания PD-регулятора.
+
+### Результаты эксперимента MPC
+
+| Окно будущей траектории | RMSE |
+|---|---:|
+| 20 ms | 71.47 mm |
+| 100 ms | 38.24 mm |
+| 200 ms | 14.72 mm |
+| 400 ms | 12.09 mm |
+
+При периоде движения 1.6 секунды увеличение доступного
+окна траектории с 20 до 400 мс снизило ошибку на 83.1%.
+
+### Демонстрация
+
+[![MPC demonstration](humanoid-motion-tracking/mpc/poster.png)](humanoid-motion-tracking/mpc/MPC.mp4)
+
+### Материалы
+
+- [Описание исследования](humanoid-motion-tracking/README.md)
+- [GMT — Unitree G1](humanoid-motion-tracking/gmt-demo/README.md)
+- [MPC — эксперимент](humanoid-motion-tracking/mpc/README.md)
+- [Исходная статья GMT](https://arxiv.org/abs/2506.14770)
+- [Официальная реализация GMT](https://github.com/zixuan417/humanoid-general-motion-tracking)
