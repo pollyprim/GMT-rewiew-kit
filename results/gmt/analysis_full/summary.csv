@@ -1,0 +1,4 @@
+file,motion,initial_hip_pitch_perturbation_deg,samples,duration_s,joint_rmse_mean_rad,joint_mae_mean_rad,base_position_rmse_m,base_position_error_max_m,minimum_base_height_m,fall_detected
+walk_full_baseline.csv,walk_stand.pkl,0.0,365,7.28,0.09090881306505547,0.06575594268063725,4.567424714350157,7.006517980757371,0.7490130122232252,0
+walk_full_plus3deg.csv,walk_stand.pkl,3.0,365,7.28,0.09103404862176727,0.06596589386067013,4.627901463320717,7.1045224892017425,0.7494163220124408,0
+walk_full_minus3deg.csv,walk_stand.pkl,-3.0,365,7.28,0.09165161821339951,0.06603825366706531,4.52943430983138,6.951635876602483,0.7490901074510116,0

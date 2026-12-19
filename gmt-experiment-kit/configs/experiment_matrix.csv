@@ -1,0 +1,9 @@
+run_id,motion_file,initial_hip_pitch_perturbation_deg,duration_s,repeat,notes
+walk_base_1,walk_stand.pkl,0,8,1,baseline
+walk_base_2,walk_stand.pkl,0,8,2,repeat baseline for reproducibility
+walk_plus3_1,walk_stand.pkl,3,8,1,small initial pose perturbation
+walk_plus3_2,walk_stand.pkl,3,8,2,repeat perturbation
+walk_minus3_1,walk_stand.pkl,-3,8,1,opposite perturbation direction
+walk_plus6_1,walk_stand.pkl,6,8,1,only if +3 degree trial is safe/stable
+walk_minus6_1,walk_stand.pkl,-6,8,1,only if -3 degree trial is safe/stable
+airkick_base_1,airkick_stand.pkl,0,8,1,dynamic reference baseline

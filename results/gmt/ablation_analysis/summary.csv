@@ -1,0 +1,3 @@
+file,motion,initial_hip_pitch_perturbation_deg,samples,duration_s,joint_rmse_mean_rad,joint_mae_mean_rad,base_position_rmse_m,base_position_error_max_m,minimum_base_height_m,fall_detected
+ablation_full.csv,walk_stand.pkl,0.0,365,7.28,0.09090881306505547,0.06575594268063725,4.567424714350157,7.006517980757371,0.7490130122232252,0
+ablation_current_only.csv,walk_stand.pkl,0.0,365,7.28,0.1054047832664208,0.0748822937667278,4.270264471001665,6.595117577085106,0.7557836498613778,0
