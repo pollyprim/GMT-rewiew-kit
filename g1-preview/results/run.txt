@@ -1,0 +1,6 @@
+2a590de25a1eb08e47491977a738549c22f16e1f 3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)] 2.7.1+cu128 3.3.7 2.0.2
+bf965da77571a5bb0dbb291b349b387a258c1b34cb86173cc7502f9ec2015755 assets/pretrained_checkpoints/pretrained.pt
+d589025f011776311c9d90038f9b5fa8626b921bc03477c336f37ce9855d8b92 assets/robots/g1/g1.xml
+13610cc7bca2fca0d0c5b2ad7bcbca61538556bdd82f2645b39980d1eeee7b75 assets/motions/walk_stand.pkl
+c350086e22dc2cfce1a8c17b7cab027cd0e152e24c9f96d5820e85c529e767ef assets/motions/squat.pkl
+39f62b0eb6bda3afbe8d81b5523f582a5dd4c81f47618ee26dcb70dbab505755 assets/motions/airkick_stand.pkl
